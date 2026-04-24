@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How AI is Changing the Way We Work | Vaibhav Chauhan</title>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --ink: #0f1117;
+    --paper: #f4f6fb;
+    --blue: #2563eb;
+    --blue-light: #dbeafe;
+    --muted: #5a6278;
+    --white: #ffffff;
+    --serif: 'Lora', Georgia, serif;
+    --sans: 'DM Sans', sans-serif;
+  }
+  body { font-family: var(--sans); background: var(--paper); color: var(--ink); line-height: 1.8; }
+
+  /* TOP BAR */
+  .topbar {
+    background: var(--blue);
+    color: #fff;
+    text-align: center;
+    padding: 0.6rem 1rem;
+    font-size: 0.72rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    font-weight: 500;
+  }
+
+  /* HERO */
+  .article-hero {
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 4rem 2rem 2rem;
+    text-align: center;
+  }
+  .article-category {
+    display: inline-block;
+    background: var(--blue);
+    color: #fff;
+    font-size: 0.68rem;
+    font-weight: 500;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    padding: 4px 14px;
+    margin-bottom: 1.5rem;
+  }
+  .article-title {
+    font-family: var(--serif);
+    font-size: clamp(2rem, 5vw, 3.2rem);
+    font-weight: 700;
+    line-height: 1.2;
+    color: var(--ink);
+    margin-bottom: 1.2rem;
+  }
+  .article-title em { font-style: italic; color: var(--blue); }
+  .article-subtitle {
+    font-size: 1.05rem;
+    color: var(--muted);
+    max-width: 560px;
+    margin: 0 auto 2rem;
+    line-height: 1.7;
+  }
+  .article-meta {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+    font-size: 0.78rem;
+    color: var(--muted);
+    font-weight: 500;
+    letter-spacing: 0.05em;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid #d1d9f0;
+  }
+  .meta-dot { color: var(--blue); }
+
+  /* BODY */
+  .article-body {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 2.5rem 2rem 4rem;
+  }
+  .article-body p {
+    font-size: 1rem;
+    color: #2a2e3d;
+    line-height: 1.9;
+    margin-bottom: 1.5rem;
+  }
+  .article-body h2 {
+    font-family: var(--serif);
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--ink);
+    margin: 2.5rem 0 1rem;
+    padding-left: 1rem;
+    border-left: 3px solid var(--blue);
+  }
+  .article-body h2 .num {
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--blue);
+    display: block;
+    margin-bottom: 0.2rem;
+    font-family: var(--sans);
+  }
+
+  /* HIGHLIGHT BOX */
+  .highlight-box {
+    background: var(--blue-light);
+    border-left: 4px solid var(--blue);
+    padding: 1.2rem 1.5rem;
+    margin: 2rem 0;
+    border-radius: 0 6px 6px 0;
+  }
+  .highlight-box p { margin: 0; font-size: 0.95rem; color: #1d4ed8; font-weight: 500; }
+
+  /* AI TOOLS GRID */
+  .tools-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    margin: 2rem 0;
+  }
+  .tool-card {
+    background: var(--white);
+    border: 1px solid #d1d9f0;
+    padding: 1.2rem;
+    border-radius: 6px;
+  }
+  .tool-card .tool-name { font-weight: 600; font-size: 0.95rem; color: var(--ink); margin-bottom: 0.3rem; }
+  .tool-card .tool-use { font-size: 0.82rem; color: var(--muted); line-height: 1.5; }
+  .tool-card .tool-icon { font-size: 1.4rem; margin-bottom: 0.5rem; }
+
+  /* STAT CARDS */
+  .stat-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    margin: 2rem 0;
+  }
+  .stat-card {
+    background: var(--blue);
+    padding: 1.2rem;
+    text-align: center;
+    border-radius: 4px;
+  }
+  .stat-card .big { font-family: var(--serif); font-size: 1.8rem; font-weight: 700; color: #fff; }
+  .stat-card .label { font-size: 0.7rem; color: #bfdbfe; text-transform: uppercase; letter-spacing: 0.1em; font-weight: 500; margin-top: 0.2rem; }
+
+  /* CONCLUSION */
+  .conclusion {
+    background: var(--ink);
+    color: #c7d2f0;
+    padding: 2rem;
+    margin-top: 3rem;
+    border-radius: 4px;
+  }
+  .conclusion h3 { font-family: var(--serif); font-size: 1.3rem; margin-bottom: 0.8rem; color: #fff; }
+  .conclusion p { font-size: 0.92rem; line-height: 1.8; margin: 0; }
+
+  /* AUTHOR */
+  .author-box {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 2rem 2rem 4rem;
+    display: flex;
+    align-items: center;
+    gap: 1.2rem;
+    border-top: 1px solid #d1d9f0;
+  }
+  .author-avatar {
+    width: 52px; height: 52px;
+    background: var(--blue);
+    display: flex; align-items: center; justify-content: center;
+    font-family: var(--serif);
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #fff;
+    flex-shrink: 0;
+    border-radius: 4px;
+  }
+  .author-name { font-weight: 600; font-size: 0.9rem; color: var(--ink); }
+  .author-bio { font-size: 0.8rem; color: var(--muted); margin-top: 0.2rem; }
+
+  @media (max-width: 600px) {
+    .stat-row { grid-template-columns: 1fr; }
+    .tools-grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">Written by Vaibhav Chauhan · Content Writer · vishuc061@gmail.com</div>
+
+<div class="article-hero">
+  <span class="article-category">🤖 Technology & AI</span>
+  <h1 class="article-title">How AI is <em>Changing</em> the Way We Work</h1>
+  <p class="article-subtitle">Artificial Intelligence is no longer the future — it is already here, and it is reshaping every job and industry around us.</p>
+  <div class="article-meta">
+    <span>By Vaibhav Chauhan</span>
+    <span class="meta-dot">✦</span>
+    <span>8 min read</span>
+    <span class="meta-dot">✦</span>
+    <span>Technology · AI</span>
+  </div>
+</div>
+
+<div class="article-body">
+
+  <p>A few years ago, Artificial Intelligence (AI) was something you only saw in science fiction movies. Today, it is in your phone, your email inbox, your bank app, and even in the tools that doctors use. AI is no longer a distant technology — it is already changing how millions of people work every single day.</p>
+
+  <p>Whether you are a student, a freelancer, a business owner, or a professional — understanding AI is no longer optional. In this article, we will look at exactly how AI is changing the workplace and what it means for you.</p>
+
+  <div class="stat-row">
+    <div class="stat-card">
+      <div class="big">85M</div>
+      <div class="label">jobs transformed by AI by 2025</div>
+    </div>
+    <div class="stat-card">
+      <div class="big">97M</div>
+      <div class="label">new AI-related jobs created</div>
+    </div>
+    <div class="stat-card">
+      <div class="big">40%</div>
+      <div class="label">of work tasks can use AI tools</div>
+    </div>
+  </div>
+
+  <h2><span class="num">Change 01</span>AI is Handling Repetitive Tasks</h2>
+  <p>One of the biggest changes AI has brought is the automation of boring, repetitive tasks. Things like replying to emails, scheduling meetings, generating reports, and data entry — AI tools can now do all of this in seconds.</p>
+  <p>For example, a customer service team that used to spend 8 hours answering the same questions can now use an AI chatbot to handle 80% of those queries automatically. This frees up humans to focus on more creative and meaningful work.</p>
+
+  <div class="highlight-box">
+    <p>💡 What this means for you: If your job involves a lot of repetitive tasks, start learning AI tools now. The people who use AI are replacing the people who don't.</p>
+  </div>
+
+  <h2><span class="num">Change 02</span>AI Tools Are Making Everyone More Productive</h2>
+  <p>Today, anyone — even with zero technical skills — can use powerful AI tools to work faster and better. Here are some of the most popular AI tools that are already being used by professionals worldwide:</p>
+
+  <div class="tools-grid">
+    <div class="tool-card">
+      <div class="tool-icon">✍️</div>
+      <div class="tool-name">ChatGPT / Claude</div>
+      <div class="tool-use">Writing emails, articles, summaries, and answering questions instantly</div>
+    </div>
+    <div class="tool-card">
+      <div class="tool-icon">🎨</div>
+      <div class="tool-name">Canva AI / Midjourney</div>
+      <div class="tool-use">Creating professional designs and images without a designer</div>
+    </div>
+    <div class="tool-card">
+      <div class="tool-icon">📊</div>
+      <div class="tool-name">Notion AI</div>
+      <div class="tool-use">Organising notes, generating reports, and managing projects smarter</div>
+    </div>
+    <div class="tool-card">
+      <div class="tool-icon">🔍</div>
+      <div class="tool-name">Grammarly AI</div>
+      <div class="tool-use">Fixing grammar, improving writing tone, and making content clearer</div>
+    </div>
+  </div>
+
+  <h2><span class="num">Change 03</span>New Jobs Are Being Created</h2>
+  <p>Many people are afraid that AI will take away all jobs. But the reality is more nuanced. Yes, some jobs are being automated. But AI is also creating <strong>brand new jobs</strong> that did not exist 5 years ago.</p>
+  <p>Jobs like AI Prompt Engineer, AI Trainer, Machine Learning Specialist, and AI Content Strategist are in huge demand right now. Companies around the world are desperately looking for people who understand how to work <em>with</em> AI — not just people who are afraid of it.</p>
+
+  <div class="highlight-box">
+    <p>💡 Key Insight: The future does not belong to people who are replaced by AI. It belongs to people who learn to use AI as a tool to multiply their skills.</p>
+  </div>
+
+  <h2><span class="num">Change 04</span>AI is Personalising Everything</h2>
+  <p>Have you noticed that Netflix always recommends shows you actually want to watch? Or that Amazon shows you products you were just thinking about? That is AI at work — analysing your behaviour and personalising your experience.</p>
+  <p>In the workplace, AI is being used to personalise training for employees, suggest the right leads for salespeople, and even help doctors choose the best treatment for individual patients. Personalisation powered by AI is making every industry smarter and more efficient.</p>
+
+  <h2><span class="num">Change 05</span>Remote Work Got Smarter Because of AI</h2>
+  <p>The rise of remote work after 2020 was powered largely by AI and digital tools. AI-powered video conferencing, smart project management tools, automated workflows, and virtual assistants made it possible for teams across the world to work together seamlessly.</p>
+  <p>Tools like Zoom's AI meeting summaries, Slack's AI search, and Microsoft Copilot mean that remote workers are now more productive than ever — sometimes even more than those in offices.</p>
+
+  <div class="conclusion">
+    <h3>Final Thoughts</h3>
+    <p>AI is not something to fear — it is something to understand and embrace. The world of work is changing fast, and those who adapt will thrive. You do not need to be a programmer or a tech expert. You just need to be curious, open to learning, and willing to try new tools. Start with one AI tool this week — and see how it changes your work forever.</p>
+  </div>
+
+</div>
+
+<div class="author-box">
+  <div class="author-avatar">V</div>
+  <div>
+    <div class="author-name">Vaibhav Chauhan</div>
+    <div class="author-bio">Content Writer specializing in Finance & Technology. Available for blog posts, SEO articles & copywriting. · vishuc061@gmail.com · +91 95364 11779</div>
+  </div>
+</div>
+
+</body>
+</html>

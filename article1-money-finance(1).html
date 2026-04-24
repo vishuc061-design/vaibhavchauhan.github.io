@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>5 Simple Money Habits That Can Change Your Life | Vaibhav Chauhan</title>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --ink: #1c1a14;
+    --paper: #faf8f3;
+    --gold: #c49a3c;
+    --gold-light: #f0e4c4;
+    --muted: #6b6555;
+    --accent: #2d6a4f;
+    --white: #ffffff;
+    --serif: 'Lora', Georgia, serif;
+    --sans: 'DM Sans', sans-serif;
+  }
+  body { font-family: var(--sans); background: var(--paper); color: var(--ink); line-height: 1.8; }
+
+  /* TOP BAR */
+  .topbar {
+    background: var(--ink);
+    color: var(--gold-light);
+    text-align: center;
+    padding: 0.6rem 1rem;
+    font-size: 0.72rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    font-weight: 500;
+  }
+
+  /* HERO */
+  .article-hero {
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 4rem 2rem 2rem;
+    text-align: center;
+  }
+  .article-category {
+    display: inline-block;
+    background: var(--accent);
+    color: #fff;
+    font-size: 0.68rem;
+    font-weight: 500;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    padding: 4px 14px;
+    margin-bottom: 1.5rem;
+  }
+  .article-title {
+    font-family: var(--serif);
+    font-size: clamp(2rem, 5vw, 3.2rem);
+    font-weight: 700;
+    line-height: 1.2;
+    color: var(--ink);
+    margin-bottom: 1.2rem;
+  }
+  .article-title em { font-style: italic; color: var(--gold); }
+  .article-subtitle {
+    font-size: 1.05rem;
+    color: var(--muted);
+    max-width: 560px;
+    margin: 0 auto 2rem;
+    line-height: 1.7;
+  }
+  .article-meta {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+    font-size: 0.78rem;
+    color: var(--muted);
+    font-weight: 500;
+    letter-spacing: 0.05em;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid var(--gold-light);
+  }
+  .meta-dot { color: var(--gold); }
+
+  /* BODY */
+  .article-body {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 2.5rem 2rem 5rem;
+  }
+  .article-body p {
+    font-size: 1rem;
+    color: #3a3628;
+    line-height: 1.9;
+    margin-bottom: 1.5rem;
+  }
+  .article-body h2 {
+    font-family: var(--serif);
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--ink);
+    margin: 2.5rem 0 1rem;
+    padding-left: 1rem;
+    border-left: 3px solid var(--gold);
+  }
+  .article-body h2 .num {
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--gold);
+    display: block;
+    margin-bottom: 0.2rem;
+    font-family: var(--sans);
+  }
+
+  /* HIGHLIGHT BOX */
+  .highlight-box {
+    background: #f0f7f4;
+    border-left: 4px solid var(--accent);
+    padding: 1.2rem 1.5rem;
+    margin: 2rem 0;
+    border-radius: 0 6px 6px 0;
+  }
+  .highlight-box p {
+    margin: 0;
+    font-size: 0.95rem;
+    color: var(--accent);
+    font-weight: 500;
+  }
+
+  /* STAT CARDS */
+  .stat-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    margin: 2rem 0;
+  }
+  .stat-card {
+    background: var(--white);
+    border: 1px solid var(--gold-light);
+    padding: 1.2rem;
+    text-align: center;
+  }
+  .stat-card .big { font-family: var(--serif); font-size: 2rem; font-weight: 700; color: var(--gold); }
+  .stat-card .label { font-size: 0.72rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.1em; font-weight: 500; margin-top: 0.2rem; }
+
+  /* CONCLUSION */
+  .conclusion {
+    background: var(--ink);
+    color: var(--gold-light);
+    padding: 2rem;
+    margin-top: 3rem;
+  }
+  .conclusion h3 { font-family: var(--serif); font-size: 1.3rem; margin-bottom: 0.8rem; color: #fff; }
+  .conclusion p { font-size: 0.92rem; color: #b0a98a; line-height: 1.8; margin: 0; }
+
+  /* AUTHOR */
+  .author-box {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 0 2rem 4rem;
+    display: flex;
+    align-items: center;
+    gap: 1.2rem;
+    border-top: 1px solid var(--gold-light);
+    padding-top: 2rem;
+  }
+  .author-avatar {
+    width: 52px; height: 52px;
+    background: var(--gold);
+    display: flex; align-items: center; justify-content: center;
+    font-family: var(--serif);
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #fff;
+    flex-shrink: 0;
+  }
+  .author-name { font-weight: 600; font-size: 0.9rem; color: var(--ink); }
+  .author-bio { font-size: 0.8rem; color: var(--muted); margin-top: 0.2rem; }
+
+  @media (max-width: 600px) {
+    .stat-row { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">Written by Vaibhav Chauhan · Content Writer · vishuc061@gmail.com</div>
+
+<div class="article-hero">
+  <span class="article-category">💰 Money & Finance</span>
+  <h1 class="article-title">5 Simple Money Habits That Can <em>Change Your Life</em></h1>
+  <p class="article-subtitle">You don't need a big salary to build wealth. You just need the right habits — starting today.</p>
+  <div class="article-meta">
+    <span>By Vaibhav Chauhan</span>
+    <span class="meta-dot">✦</span>
+    <span>7 min read</span>
+    <span class="meta-dot">✦</span>
+    <span>Finance · Beginners</span>
+  </div>
+</div>
+
+<div class="article-body">
+
+  <p>Most people think building wealth is only for people who earn a lot of money. But that is not true. The real secret to financial success is not how much you earn — it is how you <strong>manage</strong> what you earn. Small, consistent habits done every day can make a huge difference over time.</p>
+
+  <p>In this article, we will look at 5 simple money habits that anyone can start — no matter how much you earn right now.</p>
+
+  <div class="stat-row">
+    <div class="stat-card">
+      <div class="big">80%</div>
+      <div class="label">of Indians have no savings plan</div>
+    </div>
+    <div class="stat-card">
+      <div class="big">₹500</div>
+      <div class="label">saved daily = ₹1.8L per year</div>
+    </div>
+    <div class="stat-card">
+      <div class="big">10×</div>
+      <div class="label">wealth growth with good habits</div>
+    </div>
+  </div>
+
+  <h2><span class="num">Habit 01</span>Track Every Rupee You Spend</h2>
+  <p>The first step to managing money is knowing where it goes. Most people have no idea how much they spend on food, entertainment, or random online shopping. Start writing down every expense — even a ₹20 chai. You can use a simple notebook or a free app like <strong>Walnut</strong> or <strong>Money Manager</strong>.</p>
+  <p>When you see your spending clearly, you will be shocked. Most people find they are wasting ₹3,000–₹5,000 every month on things they don't even remember buying.</p>
+
+  <div class="highlight-box">
+    <p>💡 Pro Tip: Spend just 5 minutes every night reviewing what you spent that day. This one habit alone can save you thousands every month.</p>
+  </div>
+
+  <h2><span class="num">Habit 02</span>Pay Yourself First</h2>
+  <p>Most people save whatever is left after spending. This is a big mistake. Instead, the moment your salary comes in — immediately transfer a fixed amount to your savings account. Even ₹500 or ₹1,000 per month is a great start.</p>
+  <p>This is called <strong>"Pay Yourself First"</strong> — a concept used by the world's most successful investors. When saving becomes automatic, you stop making excuses and your wealth grows quietly in the background.</p>
+
+  <h2><span class="num">Habit 03</span>Follow the 50-30-20 Rule</h2>
+  <p>This is one of the most popular budgeting methods in the world — and it works beautifully for Indian earners too. Here is how it works:</p>
+  <p><strong>50%</strong> of your income → Needs (rent, food, bills)<br>
+  <strong>30%</strong> of your income → Wants (eating out, movies, clothes)<br>
+  <strong>20%</strong> of your income → Savings and investments</p>
+  <p>For example, if you earn ₹20,000 per month — save ₹4,000 automatically, spend ₹6,000 on enjoyment, and ₹10,000 on essentials. Simple, clean, effective.</p>
+
+  <h2><span class="num">Habit 04</span>Avoid Lifestyle Inflation</h2>
+  <p>When people get a raise or earn more money, the first thing they do is upgrade their lifestyle — bigger phone, better bike, more eating out. This is called <strong>lifestyle inflation</strong> and it is the number one reason why people with good salaries still have no savings.</p>
+  <p>The rule is simple: when your income increases, increase your <em>savings</em> first — not your spending. Live like you are still earning your old salary, and invest the difference.</p>
+
+  <div class="highlight-box">
+    <p>💡 Real Talk: A person earning ₹30,000 with good habits will always be richer than a person earning ₹60,000 with bad habits.</p>
+  </div>
+
+  <h2><span class="num">Habit 05</span>Start Investing Early — Even Small Amounts</h2>
+  <p>Saving money in a bank account is good. But investing is how you <em>grow</em> your money. Thanks to compound interest, even small investments made early can become very large over time.</p>
+  <p>You can start a <strong>SIP (Systematic Investment Plan)</strong> in a mutual fund with just ₹500 per month. Apps like <strong>Groww</strong> or <strong>Zerodha Coin</strong> make this very easy. Start today — your future self will thank you.</p>
+
+  <div class="conclusion">
+    <h3>Final Thoughts</h3>
+    <p>You don't need to be a financial expert to build wealth. You just need to be consistent. Start with one habit from this list today — track your spending, save ₹500, or open a Groww account. Small steps taken daily lead to big results over time. Financial freedom is not a dream — it is a decision.</p>
+  </div>
+
+</div>
+
+<div class="author-box">
+  <div class="author-avatar">V</div>
+  <div>
+    <div class="author-name">Vaibhav Chauhan</div>
+    <div class="author-bio">Content Writer specializing in Finance & Technology. Available for blog posts, SEO articles & copywriting. · vishuc061@gmail.com · +91 95364 11779</div>
+  </div>
+</div>
+
+</body>
+</html>
